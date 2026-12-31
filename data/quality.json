@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-31T17:02:39+00:00",
-  "row_count": 15582,
+  "checked_at": "2026-12-31T23:34:59+00:00",
+  "row_count": 15624,
   "checks": [
     {
       "check": "freshness",
@@ -20,7 +20,7 @@
     {
       "check": "volume",
       "status": "pass",
-      "detail": "15,582 hourly rows (was 15,582)"
+      "detail": "15,624 hourly rows (was 15,582)"
     }
   ]
 }
