@@ -1,0 +1,9 @@
+# Locations tracked by the pipeline. Add a city here and the next run backfills it.
+cities:
+  - {id: pittsburgh,   name: Pittsburgh,   region: PA,    lat: 40.4406, lon: -79.9959}
+  - {id: philadelphia, name: Philadelphia, region: PA,    lat: 39.9526, lon: -75.1652}
+  - {id: new_castle,   name: New Castle,   region: DE,    lat: 39.6620, lon: -75.5663}
+  - {id: new_york,     name: New York,     region: NY,    lat: 40.7128, lon: -74.0060}
+  - {id: chicago,      name: Chicago,      region: IL,    lat: 41.8781, lon: -87.6298}
+  - {id: los_angeles,  name: Los Angeles,  region: CA,    lat: 34.0522, lon: -118.2437}
+  - {id: accra,        name: Accra,        region: Ghana, lat: 5.6037,  lon: -0.1870}

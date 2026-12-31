@@ -1,0 +1,8 @@
+data/warehouse.duckdb
+data/warehouse.duckdb.wal
+transform/target/
+transform/logs/
+transform/.user.yml
+logs/
+__pycache__/
+.pytest_cache/

@@ -1,0 +1,35 @@
+version: 2
+
+models:
+  - name: stg_air_quality_hourly
+    description: One row per city per hour, latest ingested version wins.
+    columns:
+      - name: city_id
+        tests: [not_null, {relationships: {arguments: {to: ref('stg_cities'), field: city_id}}}]
+      - name: observed_at
+        tests: [not_null]
+  - name: stg_cities
+    columns:
+      - name: city_id
+        tests: [unique, not_null]
+  - name: dim_city
+    columns:
+      - name: city_id
+        tests: [unique, not_null]
+  - name: fct_air_quality_hourly
+    columns:
+      - name: aqi_category
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['Good', 'Moderate', 'Unhealthy for Sensitive Groups', 'Unhealthy', 'Very Unhealthy', 'Hazardous']
+  - name: fct_city_daily
+    columns:
+      - name: hours_observed
+        tests: [not_null]
+      - name: completeness
+        tests: [not_null]
+  - name: city_scorecard
+    columns:
+      - name: city_id
+        tests: [unique, not_null]

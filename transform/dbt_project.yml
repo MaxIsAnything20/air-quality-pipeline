@@ -1,0 +1,15 @@
+name: air_quality
+version: "1.0.0"
+profile: air_quality
+model-paths: ["models"]
+test-paths: ["tests"]
+target-path: "target"
+clean-targets: ["target"]
+vars:
+  lake: "../data/lake/raw"
+models:
+  air_quality:
+    staging:
+      +materialized: table
+    marts:
+      +materialized: table

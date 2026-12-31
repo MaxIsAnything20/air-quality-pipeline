@@ -1,0 +1,26 @@
+{
+  "checked_at": "2026-12-31T17:00:48+00:00",
+  "row_count": 15582,
+  "checks": [
+    {
+      "check": "freshness",
+      "status": "pass",
+      "detail": "0 of 7 cities have no reading in the last 6 h"
+    },
+    {
+      "check": "completeness",
+      "status": "pass",
+      "detail": "2026-12-30: all cities have 24/24 hours"
+    },
+    {
+      "check": "ingest",
+      "status": "pass",
+      "detail": "latest run succeeded for every city"
+    },
+    {
+      "check": "volume",
+      "status": "pass",
+      "detail": "15,582 hourly rows (was 15,582)"
+    }
+  ]
+}
