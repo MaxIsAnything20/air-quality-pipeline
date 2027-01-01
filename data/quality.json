@@ -1,6 +1,6 @@
 {
-  "checked_at": "2026-12-31T23:34:59+00:00",
-  "row_count": 15624,
+  "checked_at": "2027-01-01T06:50:43+00:00",
+  "row_count": 15673,
   "checks": [
     {
       "check": "freshness",
@@ -10,7 +10,7 @@
     {
       "check": "completeness",
       "status": "pass",
-      "detail": "2026-12-30: all cities have 24/24 hours"
+      "detail": "2026-12-31: all cities have 24/24 hours"
     },
     {
       "check": "ingest",
@@ -20,7 +20,7 @@
     {
       "check": "volume",
       "status": "pass",
-      "detail": "15,624 hourly rows (was 15,582)"
+      "detail": "15,673 hourly rows (was 15,624)"
     }
   ]
 }
